@@ -1,7 +1,7 @@
 // File: frontend/src/services/analyticsService.js
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:8082/api';
+const API_BASE_URL = 'https://smart-waste-management-system-yjni.onrender.com/api';
 
 /**
  * Analytics Service - Handles all analytics-related API calls
